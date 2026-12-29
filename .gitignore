@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+data/
+.DS_Store
+advent-of-0g-starter-main/
+npm
+tsx
+advent-of-0g-starter@1.0.0
